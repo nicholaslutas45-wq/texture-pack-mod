@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "texturemaker",
+  "version": "1.0.0",
+  "name": "Texture Maker",
+  "description": "Edit textures in game.",
+  "environment": "client",
+  "entrypoints": { "client": ["texturemaker.TextureMaker"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": ">=1.21 <=1.21.1", "fabric-api": "*" }
+}
